@@ -1,0 +1,39 @@
+% Biên dịch: lualatex mau.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\usepackage{amsmath}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\renewcommand{\contentsname}{Mục lục}
+
+\title{Tên tài liệu}
+\author{Người soạn}
+\date{\today}
+
+\begin{document}
+\maketitle
+\tableofcontents
+
+\section{Tóm tắt}
+Một đến ba câu nêu kết luận.
+
+\section{Nội dung}
+Phương trình $ax^2+bx+c=0$ với $a\neq 0$ và $\Delta=b^2-4ac\ge 0$ có nghiệm
+\[ x=\frac{-b\pm\sqrt{\Delta}}{2a}. \]
+
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+Hạng mục & Số lượng \\
+\midrule
+Ví dụ & 10 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Việc cần làm}
+\begin{itemize}
+  \item Ai làm, làm gì, hạn nào.
+\end{itemize}
+\end{document}

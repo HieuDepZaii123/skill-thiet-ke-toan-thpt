@@ -34,14 +34,25 @@ Tài liệu tiếng Việt, đọc được như sổ tay và dùng được là
 
 - [Workflow ra quyết định](workflow/QUYET-DINH-TAI-CHINH.md)
 
-## 6. Build và deploy website
+## 6. Slide Canva
+
+- [SKILL.md](slide-canva/SKILL.md)
+- [Workflow làm slide](workflow/SLIDE-CANVA.md)
+
+## 7. Tài liệu PDF, TeX, Word, Docs
+
+- [SKILL.md](tai-lieu/SKILL.md)
+- [Mẫu TeX tiếng Việt](tai-lieu/templates/mau.tex)
+- [Workflow tạo tài liệu](workflow/TAI-LIEU.md)
+
+## 8. Build và deploy website
 
 - [Workflow build và deploy](workflow/BUILD-DEPLOY.md)
 
 ## Cách dùng
 
 - **Người đọc:** mở tệp theo thứ tự ở trên.
-- **Trợ lý AI hỗ trợ skill:** chép thư mục skill (`thiet-ke-toan-thpt`, `tu-dong-hoa-doanh-nghiep`, `ke-toan` hoặc `phan-tich-du-lieu`) vào thư mục skill của trợ lý, ví dụ `~/.claude/skills/` với Claude Code.
+- **Trợ lý AI hỗ trợ skill:** chép thư mục skill (`thiet-ke-toan-thpt`, `tu-dong-hoa-doanh-nghiep`, `ke-toan`, `phan-tich-du-lieu`, `slide-canva` hoặc `tai-lieu`) vào thư mục skill của trợ lý, ví dụ `~/.claude/skills/` với Claude Code.
 
 ## Giấy phép
 
