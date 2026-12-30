@@ -45,14 +45,18 @@ Tài liệu tiếng Việt, đọc được như sổ tay và dùng được là
 - [Mẫu TeX tiếng Việt](tai-lieu/templates/mau.tex)
 - [Workflow tạo tài liệu](workflow/TAI-LIEU.md)
 
-## 8. Build và deploy website
+## 8. Tóm tắt văn bản
+
+- [SKILL.md](tom-tat-van-ban/SKILL.md): quy trình, mẫu đầu ra và ví dụ.
+
+## 9. Build và deploy website
 
 - [Workflow build và deploy](workflow/BUILD-DEPLOY.md)
 
 ## Cách dùng
 
 - **Người đọc:** mở tệp theo thứ tự ở trên.
-- **Trợ lý AI hỗ trợ skill:** chép thư mục skill (`thiet-ke-toan-thpt`, `tu-dong-hoa-doanh-nghiep`, `ke-toan`, `phan-tich-du-lieu`, `slide-canva` hoặc `tai-lieu`) vào thư mục skill của trợ lý, ví dụ `~/.claude/skills/` với Claude Code.
+- **Trợ lý AI hỗ trợ skill:** chép thư mục skill (`thiet-ke-toan-thpt`, `tu-dong-hoa-doanh-nghiep`, `ke-toan`, `phan-tich-du-lieu`, `slide-canva`, `tai-lieu` hoặc `tom-tat-van-ban`) vào thư mục skill của trợ lý, ví dụ `~/.claude/skills/` với Claude Code.
 
 ## Giấy phép
 
