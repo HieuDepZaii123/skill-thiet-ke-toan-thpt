@@ -59,3 +59,7 @@ Với ý được chọn: giả định rủi ro nhất là gì, phép thử r�
 - Không tự nhận là «chưa ai làm» khi chưa tìm hiểu.
 - Không sao chép tác phẩm, thương hiệu của người khác.
 - Sáng tạo không vượt an toàn, quyền riêng tư hay phạm vi được giao.
+
+## Khi cần trả lời ngắn
+
+Chỉ đưa 3 hướng và phép thử cho hướng được chọn. Đặt lại vấn đề, mở rộng và chấm điểm vẫn làm trong nháp.
