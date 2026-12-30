@@ -8,6 +8,7 @@ Bộ hướng dẫn (skill) giúp người soạn bài và trợ lý AI thiết 
 2. [Mẫu bài và lời giải](thiet-ke-toan-thpt/references/bai-hoc.md): khung viết, có ví dụ hoàn chỉnh.
 3. [Đề luyện THPT](thiet-ke-toan-thpt/references/de-thpt.md): cấu trúc ba phần và cách rút đề.
 4. [Giao diện](thiet-ke-toan-thpt/references/giao-dien.md): màu, chữ, khoảng cách, khả năng tiếp cận.
+5. [Workflow cho AI agent](workflow/WORKFLOW.md): bảy bước từ yêu cầu đến phát hành.
 
 ## Cách dùng
 
