@@ -20,14 +20,28 @@ Tài liệu tiếng Việt, đọc được như sổ tay và dùng được là
 - [An toàn và dữ liệu](tu-dong-hoa-doanh-nghiep/references/an-toan.md)
 - [Workflow tự động hóa](workflow/TU-DONG-HOA.md)
 
-## 3. Build và deploy website
+## 3. Kế toán
+
+- [SKILL.md](ke-toan/SKILL.md)
+- [Workflow khóa sổ tháng](workflow/KE-TOAN.md)
+
+## 4. Phân tích dữ liệu
+
+- [SKILL.md](phan-tich-du-lieu/SKILL.md)
+- [Workflow phân tích](workflow/PHAN-TICH-DU-LIEU.md)
+
+## 5. Quyết định tài chính
+
+- [Workflow ra quyết định](workflow/QUYET-DINH-TAI-CHINH.md)
+
+## 6. Build và deploy website
 
 - [Workflow build và deploy](workflow/BUILD-DEPLOY.md)
 
 ## Cách dùng
 
 - **Người đọc:** mở tệp theo thứ tự ở trên.
-- **Trợ lý AI hỗ trợ skill:** chép thư mục skill (`thiet-ke-toan-thpt` hoặc `tu-dong-hoa-doanh-nghiep`) vào thư mục skill của trợ lý, ví dụ `~/.claude/skills/` với Claude Code.
+- **Trợ lý AI hỗ trợ skill:** chép thư mục skill (`thiet-ke-toan-thpt`, `tu-dong-hoa-doanh-nghiep`, `ke-toan` hoặc `phan-tich-du-lieu`) vào thư mục skill của trợ lý, ví dụ `~/.claude/skills/` với Claude Code.
 
 ## Giấy phép
 
