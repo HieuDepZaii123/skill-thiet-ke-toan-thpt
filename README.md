@@ -1,20 +1,33 @@
-# Skill: Thiết kế Toán THPT
+# Bộ skill và workflow cho người và AI agent
 
-Bộ hướng dẫn (skill) giúp người soạn bài và trợ lý AI thiết kế bài học, lời giải, đề luyện và giao diện học Toán lớp 10–12. Đúc kết từ dự án Bàn Toán.
+Tài liệu tiếng Việt, đọc được như sổ tay và dùng được làm skill cho trợ lý AI.
 
-## Đọc theo thứ tự
+## 1. Thiết kế Toán THPT
 
-1. [SKILL.md](thiet-ke-toan-thpt/SKILL.md): quy trình chính và danh sách kiểm tra.
-2. [Mẫu bài và lời giải](thiet-ke-toan-thpt/references/bai-hoc.md): khung viết, có ví dụ hoàn chỉnh.
-3. [Đề luyện THPT](thiet-ke-toan-thpt/references/de-thpt.md): cấu trúc ba phần và cách rút đề.
-4. [Giao diện](thiet-ke-toan-thpt/references/giao-dien.md): màu, chữ, khoảng cách, khả năng tiếp cận.
-5. [Workflow cho AI agent](workflow/WORKFLOW.md): bảy bước từ yêu cầu đến phát hành.
-6. [Workflow build và deploy](workflow/BUILD-DEPLOY.md): kiểm tra, build và phát hành website.
+Đúc kết từ dự án Bàn Toán.
+
+- [SKILL.md](thiet-ke-toan-thpt/SKILL.md): quy trình và danh sách kiểm tra.
+- [Mẫu bài và lời giải](thiet-ke-toan-thpt/references/bai-hoc.md)
+- [Đề luyện THPT](thiet-ke-toan-thpt/references/de-thpt.md)
+- [Giao diện](thiet-ke-toan-thpt/references/giao-dien.md)
+- [Workflow soạn bài](workflow/WORKFLOW.md)
+
+## 2. Tự động hóa doanh nghiệp
+
+- [SKILL.md](tu-dong-hoa-doanh-nghiep/SKILL.md): quy trình và danh sách kiểm tra.
+- [Phiếu quy trình](tu-dong-hoa-doanh-nghiep/references/phieu-quy-trinh.md)
+- [Chọn việc và tính lợi ích](tu-dong-hoa-doanh-nghiep/references/chon-viec.md)
+- [An toàn và dữ liệu](tu-dong-hoa-doanh-nghiep/references/an-toan.md)
+- [Workflow tự động hóa](workflow/TU-DONG-HOA.md)
+
+## 3. Build và deploy website
+
+- [Workflow build và deploy](workflow/BUILD-DEPLOY.md)
 
 ## Cách dùng
 
-- **Người soạn bài:** mở các tệp trên và làm theo.
-- **Trợ lý AI hỗ trợ skill:** chép thư mục `thiet-ke-toan-thpt` vào thư mục skill của trợ lý, ví dụ `~/.claude/skills/` với Claude Code.
+- **Người đọc:** mở tệp theo thứ tự ở trên.
+- **Trợ lý AI hỗ trợ skill:** chép thư mục skill (`thiet-ke-toan-thpt` hoặc `tu-dong-hoa-doanh-nghiep`) vào thư mục skill của trợ lý, ví dụ `~/.claude/skills/` với Claude Code.
 
 ## Giấy phép
 
