@@ -11,6 +11,7 @@ Tài liệu tiếng Việt, đọc được như sổ tay và dùng được là
 - [Đề luyện THPT](thiet-ke-toan-thpt/references/de-thpt.md)
 - [Giao diện](thiet-ke-toan-thpt/references/giao-dien.md)
 - [Workflow soạn bài](workflow/WORKFLOW.md)
+- [Workflow tạo mô phỏng](workflow/MO-PHONG.md) và [mẫu mã](workflow/templates/mo-phong.tsx)
 
 ## 2. Tự động hóa doanh nghiệp
 
@@ -49,14 +50,19 @@ Tài liệu tiếng Việt, đọc được như sổ tay và dùng được là
 
 - [SKILL.md](tom-tat-van-ban/SKILL.md): quy trình, mẫu đầu ra và ví dụ.
 
-## 9. Build và deploy website
+## 9. Xây dựng web và app
+
+- [SKILL.md](xay-dung-web-app/SKILL.md)
+- [Workflow xây dựng](workflow/XAY-DUNG-WEB-APP.md)
+
+## 10. Build và deploy website
 
 - [Workflow build và deploy](workflow/BUILD-DEPLOY.md)
 
 ## Cách dùng
 
 - **Người đọc:** mở tệp theo thứ tự ở trên.
-- **Trợ lý AI hỗ trợ skill:** chép thư mục skill (`thiet-ke-toan-thpt`, `tu-dong-hoa-doanh-nghiep`, `ke-toan`, `phan-tich-du-lieu`, `slide-canva`, `tai-lieu` hoặc `tom-tat-van-ban`) vào thư mục skill của trợ lý, ví dụ `~/.claude/skills/` với Claude Code.
+- **Trợ lý AI hỗ trợ skill:** chép thư mục skill (`thiet-ke-toan-thpt`, `tu-dong-hoa-doanh-nghiep`, `ke-toan`, `phan-tich-du-lieu`, `slide-canva`, `tai-lieu`, `tom-tat-van-ban` hoặc `xay-dung-web-app`) vào thư mục skill của trợ lý, ví dụ `~/.claude/skills/` với Claude Code.
 
 ## Giấy phép
 
