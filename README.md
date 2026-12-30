@@ -55,14 +55,20 @@ Tài liệu tiếng Việt, đọc được như sổ tay và dùng được là
 - [SKILL.md](xay-dung-web-app/SKILL.md)
 - [Workflow xây dựng](workflow/XAY-DUNG-WEB-APP.md)
 
-## 10. Build và deploy website
+## 10. Gia sư toán
+
+- [Skill gia sư toán](gia-su-toan/SKILL.md): giải thích, gợi ý không lộ đáp số, sửa bài và an toàn cho học sinh.
+- [Cách chẩn đoán lỗi](gia-su-toan/references/chan-doan-loi.md): 8 nhóm nguyên nhân sai.
+- [Workflow huấn luyện gia sư](workflow/GIA-SU.md): dữ liệu, bộ chấm và giới hạn.
+
+## 11. Build và deploy website
 
 - [Workflow build và deploy](workflow/BUILD-DEPLOY.md)
 
 ## Cách dùng
 
 - **Người đọc:** mở tệp theo thứ tự ở trên.
-- **Trợ lý AI hỗ trợ skill:** chép thư mục skill (`thiet-ke-toan-thpt`, `tu-dong-hoa-doanh-nghiep`, `ke-toan`, `phan-tich-du-lieu`, `slide-canva`, `tai-lieu`, `tom-tat-van-ban` hoặc `xay-dung-web-app`) vào thư mục skill của trợ lý, ví dụ `~/.claude/skills/` với Claude Code.
+- **Trợ lý AI hỗ trợ skill:** chép thư mục skill (`thiet-ke-toan-thpt`, `tu-dong-hoa-doanh-nghiep`, `ke-toan`, `phan-tich-du-lieu`, `slide-canva`, `tai-lieu`, `tom-tat-van-ban`, `xay-dung-web-app` hoặc `gia-su-toan`) vào thư mục skill của trợ lý, ví dụ `~/.claude/skills/` với Claude Code.
 
 ## Giấy phép
 
