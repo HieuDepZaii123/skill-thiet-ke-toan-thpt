@@ -61,14 +61,21 @@ Tài liệu tiếng Việt, đọc được như sổ tay và dùng được là
 - [Cách chẩn đoán lỗi](gia-su-toan/references/chan-doan-loi.md): 8 nhóm nguyên nhân sai.
 - [Workflow huấn luyện gia sư](workflow/GIA-SU.md): dữ liệu, bộ chấm và giới hạn.
 
-## 11. Build và deploy website
+## 11. Tư duy cho AI agent
+
+- [Phân tích độc lập](phan-tich-doc-lap/SKILL.md): đi từ bằng chứng đến kết luận.
+- [Tư duy phản biện](tu-duy-phan-bien/SKILL.md): tìm lỗ hổng và xếp hạng vấn đề.
+- [Tư duy sáng tạo](tu-duy-sang-tao/SKILL.md): mở rộng nhiều hướng, chọn và thử nhỏ.
+- [Workflow tư duy](workflow/TU-DUY.md): ghép ba skill.
+
+## 12. Build và deploy website
 
 - [Workflow build và deploy](workflow/BUILD-DEPLOY.md)
 
 ## Cách dùng
 
 - **Người đọc:** mở tệp theo thứ tự ở trên.
-- **Trợ lý AI hỗ trợ skill:** chép thư mục skill (`thiet-ke-toan-thpt`, `tu-dong-hoa-doanh-nghiep`, `ke-toan`, `phan-tich-du-lieu`, `slide-canva`, `tai-lieu`, `tom-tat-van-ban`, `xay-dung-web-app` hoặc `gia-su-toan`) vào thư mục skill của trợ lý, ví dụ `~/.claude/skills/` với Claude Code.
+- **Trợ lý AI hỗ trợ skill:** chép thư mục skill (`thiet-ke-toan-thpt`, `tu-dong-hoa-doanh-nghiep`, `ke-toan`, `phan-tich-du-lieu`, `slide-canva`, `tai-lieu`, `tom-tat-van-ban`, `xay-dung-web-app`, `gia-su-toan`, `phan-tich-doc-lap`, `tu-duy-phan-bien` hoặc `tu-duy-sang-tao`) vào thư mục skill của trợ lý, ví dụ `~/.claude/skills/` với Claude Code.
 
 ## Giấy phép
 
