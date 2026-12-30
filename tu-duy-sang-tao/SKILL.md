@@ -1,9 +1,27 @@
 ---
 name: tu-duy-sang-tao
-description: Tạo nhiều hướng giải thật sự khác nhau rồi chọn và thử. Dùng khi cần ý tưởng, đặt tên, thiết kế, gỡ bế tắc, hoặc khi cách làm quen thuộc không còn hiệu quả.
+description: Giúp AI agent nghĩ ra nhiều hướng giải khác nhau thật sự, rồi chọn lọc và thử nhỏ. Dùng khi cần ý tưởng, đặt tên, thiết kế, hoặc khi cách cũ bị bế tắc. Kết quả là ba hướng (an toàn, cân bằng, táo bạo) kèm cách thử rẻ nhất.
 ---
 
 # Tư duy sáng tạo
+
+## Skill này làm gì?
+
+Giúp AI agent nghĩ ra nhiều hướng giải khác nhau thật sự, rồi chọn lọc và thử nhỏ. Dùng khi cần ý tưởng, đặt tên, thiết kế, hoặc khi cách cũ bị bế tắc. Kết quả là ba hướng (an toàn, cân bằng, táo bạo) kèm cách thử rẻ nhất.
+
+**Hình dung:** Giống buổi động não có trật tự: nghĩ rộng trước, chấm sau.
+
+**Nên dùng khi:**
+
+- Cần tên hoặc ý tưởng cho sản phẩm, bài học, sự kiện.
+- Đã thử cách quen thuộc mà không được.
+- Muốn có lựa chọn khác trước khi chốt phương án đầu tiên.
+
+**Ví dụ câu nhờ:** «Nghĩ giúp cách để học sinh chịu luyện toán mỗi ngày».
+
+**Bạn nhận được:** Ít nhất 8 ý, rút còn 3 hướng, mỗi hướng có phép thử và dấu hiệu thành công.
+
+**Giới hạn:** Ý tưởng chưa phải sự thật đã kiểm, cần thử trước khi làm lớn.
 
 Hai pha tách riêng: **mở rộng** (chưa chê) rồi **thu hẹp** (chê có tiêu chí).
 

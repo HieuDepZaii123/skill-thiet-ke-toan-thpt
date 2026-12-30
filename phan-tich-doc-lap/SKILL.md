@@ -1,9 +1,27 @@
 ---
 name: phan-tich-doc-lap
-description: Tự phân tích một câu hỏi, số liệu hay đề xuất từ bằng chứng gốc trước khi nghe theo kết luận có sẵn. Dùng khi cần đánh giá, chẩn đoán nguyên nhân, so sánh phương án hoặc kiểm tra ý kiến của người khác.
+description: Giúp AI agent tự xem bằng chứng gốc rồi mới kết luận, thay vì tin ngay ý kiến hay bản tóm tắt có sẵn. Dùng khi cần tìm nguyên nhân, đánh giá một đề xuất, so sánh phương án hoặc kiểm tra số liệu. Kết quả gồm kết luận, mức độ chắc chắn, điều đã kiểm và điều chưa biết.
 ---
 
 # Phân tích độc lập
+
+## Skill này làm gì?
+
+Giúp AI agent tự xem bằng chứng gốc rồi mới kết luận, thay vì tin ngay ý kiến hay bản tóm tắt có sẵn. Dùng khi cần tìm nguyên nhân, đánh giá một đề xuất, so sánh phương án hoặc kiểm tra số liệu. Kết quả gồm kết luận, mức độ chắc chắn, điều đã kiểm và điều chưa biết.
+
+**Hình dung:** Giống một người làm chứng cẩn thận: chỉ nói chắc điều chính mình đã xem.
+
+**Nên dùng khi:**
+
+- Bạn hỏi «vì sao doanh số giảm?» và cần câu trả lời dựa trên số liệu.
+- Ai đó đã đưa ra kết luận và bạn muốn một đánh giá thứ hai.
+- Phải chọn giữa vài phương án.
+
+**Ví dụ câu nhờ:** «Xem giúp vì sao lượt truy cập tuần này giảm, tệp số liệu đây».
+
+**Bạn nhận được:** Câu trả lời ngắn, kèm bằng chứng, giả định, mức tin (cao, vừa, thấp) và việc nên làm tiếp.
+
+**Giới hạn:** Không thay được dữ liệu còn thiếu. Khi thiếu, agent phải nói là chưa biết.
 
 Độc lập là **tự đi từ bằng chứng đến kết luận**, không phải cố nói ngược.
 

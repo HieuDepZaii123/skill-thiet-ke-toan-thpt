@@ -1,9 +1,27 @@
 ---
 name: tu-duy-phan-bien
-description: Kiểm tra độ vững của một lập luận, kế hoạch hay câu trả lời, kể cả của chính agent. Dùng khi được nhờ phản biện, rà soát, tìm lỗ hổng, hoặc trước một quyết định khó đảo ngược.
+description: Giúp AI agent tìm lỗ hổng trong lập luận, kế hoạch hoặc câu trả lời (kể cả của chính nó) để sửa trước khi làm. Dùng khi nhờ phản biện, rà soát, hoặc sắp quyết định việc khó làm lại. Kết quả là danh sách vấn đề xếp theo mức nghiêm trọng, kèm cách sửa.
 ---
 
 # Tư duy phản biện
+
+## Skill này làm gì?
+
+Giúp AI agent tìm lỗ hổng trong lập luận, kế hoạch hoặc câu trả lời (kể cả của chính nó) để sửa trước khi làm. Dùng khi nhờ phản biện, rà soát, hoặc sắp quyết định việc khó làm lại. Kết quả là danh sách vấn đề xếp theo mức nghiêm trọng, kèm cách sửa.
+
+**Hình dung:** Giống một người bạn thẳng tính: chỉ chỗ yếu để bạn sửa, không phải để thắng cãi.
+
+**Nên dùng khi:**
+
+- Trước khi gửi một kế hoạch hay báo cáo quan trọng.
+- Khi một con số hay kết luận nghe quá đẹp.
+- Trước việc khó đảo ngược như xóa dữ liệu hoặc chi tiền.
+
+**Ví dụ câu nhờ:** «Phản biện giúp kế hoạch ra mắt tính năng này».
+
+**Bạn nhận được:** Các vấn đề chia ba mức: chặn, đáng kể, nhỏ. Lập luận vững thì agent nói là vững.
+
+**Giới hạn:** Không quyết định thay bạn và không bịa lỗi cho đủ số.
 
 Mục tiêu: làm ý tưởng **tốt hơn**, không phải thắng tranh luận.
 
